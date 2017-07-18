@@ -21,13 +21,13 @@ Welcome to the Pelada wiki!
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+Pelada enhances the experience of picking teams for your pick-up soccer game. You can now create the most balanced teams in seconds as well as record goals and other match stats to analyze the game later.
 
 #### Audience
-[who is this app targeting?]
+Soccer lovers, pick-up soccer fans... this is for you!!! This group is passionate about soccer, energetic and covers a wide age and occupation range. Regardless of the amount of time they have this app will be very useful when they finally get the perfect moment to go play pick-up soccer if not motivate them to go for pick-up soccer more often.
 
 #### Experience
-[how will your users interact with this app?]
+As a normal user I will be able to let my pick-up soccer friends to take a selfie, enter their initials, soccer position, type of foot, and their skills rating. I also want to place my wonderful friends into fairly balanced teams with just a "tap!" In case we're unhappy with any of the team player combinations I want to be able to swap players between different teams. If a player wants to switch positions, I want to be able to switch with another player willing to do the switch. 
 
 [Back to top ^](#)
 
@@ -36,21 +36,27 @@ Welcome to the Pelada wiki!
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* Home/Add Participants
+* Display Teams
+* Scoreboard
 
 #### External services
-* [list which APIs or external services will your app use?]
+* Pelada will not be using any external services
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * ParticipantsListTableView
+  * TeamDisplayView
+  * UIPickerView (Position, Foot, Skills Rating),
 * View Controllers
-  * [list all view controllers you will need]
+  * TableViewController
+  * UIActivityViewController
 * Other Classes
-  * [list any other classes you will need]
+  * DisplayViewController
+  
 
 #### Data models
-* [list all Firebase data models your app will need]
+* Not sure if I'll use firebase for my app
 
 [Back to top ^](#)
 
@@ -61,11 +67,12 @@ Welcome to the Pelada wiki!
 
 #### Week 1
 _planning your app_
-* [goals for the week]
+* Use Interface Builder to build the basic UI and connect navigation controllers
+* Write down the algorithm for sorting the teams first in pseudocode then implement it in code in some function that will be invoked by tapping the "Create teams button"
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* Get the app working
 
 #### Week 3
 * [goals for the week]
